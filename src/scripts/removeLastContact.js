@@ -8,7 +8,7 @@ export const removeLastContact = async () => {
     if (contacts.length > 0) {
       contacts.pop();
 
-      writeContacts(contacts);
+      await writeContacts(contacts);
     } else {
       console.log('Dosyada veri bulunamadı.');
     }
